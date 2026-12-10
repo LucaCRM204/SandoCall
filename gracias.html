@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M64BT9Z9');</script>
+<title>Falta un toque: mandanos el mensaje | Sando Call</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://sando-call.vercel.app/gracias">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Syne;src:url(/fonts/syne-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Syne;src:url(/fonts/syne-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#f2f4f9;--paper:#fff;--ink:#0d0e10;--mute:#555960;--line:#d6dce7;--acc:#0057ff;--acc-ink:#0047d1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.nav{display:flex;align-items:center;min-height:64px;padding:0 max(5vw,16px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;color:inherit;letter-spacing:-.02em}
+.logo img{width:36px;height:36px;border-radius:9px;flex:none}
+.word{font:800 21px/1 Syne,"Arial Black",system-ui,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.word b{background:linear-gradient(90deg,#0057ff,#00baff 35%,#ff2d9b 70%,#ff7a00);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+
+main{max-width:640px;margin:0 auto;padding:clamp(36px,7vw,88px) max(5vw,16px)}
+.k{font-size:13.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--acc-ink)}
+h1{font:800 clamp(36px,6vw,56px)/1.02 Syne,"Arial Black",system-ui,sans-serif;letter-spacing:-.02em;margin:10px 0 14px}
+.lead{font-size:17.5px;color:var(--mute)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;margin-top:28px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;font-size:17px;text-decoration:none;box-shadow:0 10px 24px rgba(0,87,255,.28)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+ol{list-style:none;counter-reset:a;padding:0;margin:32px 0 0;display:grid;gap:14px}
+li{counter-increment:a;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;color:var(--mute)}
+li::before{content:counter(a);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:600}
+li b{color:var(--ink)}
+.msg{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:15px;color:var(--mute)}
+.msg b{display:block;color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.back{display:inline-block;margin-top:24px;color:var(--mute);text-underline-offset:3px}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M64BT9Z9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="nav"><a class="logo" href="/" aria-label="Sando Call, inicio"><img src="/img/sando-mark.png" alt="" width="36" height="36"><span class="word">Sando <b>Call</b></span></a></header>
+<main>
+  <p class="k">Último paso</p>
+  <h1>Falta un toque.</h1>
+  <p class="lead">Recibimos tus datos. Mandanos el mensaje por WhatsApp y coordinamos tu auditoría de respuesta.</p>
+  <a class="btn" id="go" href="https://wa.me/5491154577623" target="_blank" rel="noopener">Abrir WhatsApp con mi mensaje</a>
+  <div class="msg" id="box" hidden><b>Tu mensaje</b><span id="txt"></span></div>
+  <ol>
+    <li><div><b>Enviás el mensaje.</b> Ya está escrito con tus datos.</div></li>
+    <li><div><b>Te pedimos permiso para medir</b> y coordinamos la semana de la auditoría.</div></li>
+    <li><div><b>Te mandamos el resultado</b> y lo vemos juntos en 20 minutos.</div></li>
+  </ol>
+  <a class="back" href="/">Volver a la página</a>
+</main>
+<script>
+{
+  let msg = 'Hola, quiero la auditoría de respuesta gratis', canal = 'directo';
+  try { msg = sessionStorage.getItem('pa_msg') || msg; } catch (e) {}
+  try { canal = (JSON.parse(localStorage.getItem('pa_origen') || 'null') || {}).canal || canal; } catch (e) {}
+  const url = 'https://wa.me/5491154577623?text=' + encodeURIComponent(msg + '\n\n(ref: ' + canal + ')');
+  const go = document.getElementById('go'); go.href = url;
+  document.getElementById('txt').textContent = msg; document.getElementById('box').hidden = false;
+  window.dataLayer = window.dataLayer || [];
+  go.addEventListener('click', () => { try { dataLayer.push({ event: 'whatsapp_click', ubicacion: 'gracias', servicio: 'Auditoría', canal }); } catch (e) {} });
+}
+</script>
+</body>
+</html>

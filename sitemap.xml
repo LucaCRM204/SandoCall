@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sando-call.vercel.app/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sando-call.vercel.app/atiendex</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/llamadas-ia</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/inmobiliarias</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/concesionarias</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/consultorios</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/comercios</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/estudios</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sando-call.vercel.app/privacidad</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://sando-call.vercel.app/terminos</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://sando-call.vercel.app/eliminar-datos</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+</urlset>

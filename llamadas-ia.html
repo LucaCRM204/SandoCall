@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M64BT9Z9');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) — conversiones de Google Ads (queda acá, fuera de GTM, para no cortar la medición de la campaña) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18616847358"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18616847358');
+</script>
+<title>Llamadas con IA para recuperar leads fríos | Sando Call</title>
+<link rel="canonical" href="https://sando-call.vercel.app/llamadas-ia">
+<meta property="og:url" content="https://sando-call.vercel.app/llamadas-ia">
+<meta property="og:site_name" content="Sando Call">
+<meta name="description" content="Subís tu base y la IA de Sando Call llama a cada lead frío con voz natural, conversa y te deja en el CRM a los que quieren volver a hablar. Con filtro del Registro No Llame. Para cualquier rubro.">
+<meta property="og:title" content="Llamadas con IA para recuperar leads fríos · Sando Call">
+<meta property="og:description" content="La IA llama a tu base, conversa y te deja los interesados en el CRM. Pedí una prueba piloto.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:image" content="https://sando-call.vercel.app/og-llamadas.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE occasion, but for business owners: confident, plain, no hype
+   IDEA a dialer console in the middle of a reactivation campaign: leads with their status, one call live
+   PICTURE the campaign console with the live call card and its waveform in the logo's gradient
+   COLOUR white ground, ink #080E1E, Sando blue #0057FF in full-width bands, logo gradient only in the waveform and wordmark
+   TYPE Syne 800 (the brand's display face) + DM Sans
+   LAYOUT laptop: title row with intro and buttons at the right, console full width beneath; phone: title, buttons, live call, list */
+@font-face{font-family:Syne;src:url(/fonts/syne-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Syne;src:url(/fonts/syne-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--bg:#fff;--ink:#080e1e;--mute:#4c5466;--line:#dfe3ec;--soft:#f4f6fb;--blue:#0057ff;--blue-ink:#0047d1;--green:#0f8a4f;--amber:#a85d00;--red:#c4223c;--grad:linear-gradient(90deg,#0057ff,#00baff 35%,#ff2d9b 70%,#ff7a00)}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,"Arial Black",system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,46px)}
+h3{font-size:19px;letter-spacing:-.01em;font-weight:700}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;font:700 16px/1 "DM Sans",system-ui,sans-serif;text-decoration:none;border:1.5px solid var(--line);background:#fff;color:var(--ink);transition:transform .15s ease,background .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.main:hover{background:var(--blue-ink)}
+.btn svg{flex:none}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid #00baff;outline-offset:3px}
+.small{font-size:13.5px;color:var(--mute)}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand img{width:40px;height:40px;border-radius:10px}
+.word{font:800 22px/1 Syne,system-ui,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.word b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0 auto;padding:0}
+.nav ul a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 16px;font-size:15px;margin-left:auto;white-space:nowrap}
+@media(max-width:420px){.word{font-size:19px}.brand img{width:36px;height:36px}.nav .wrap{gap:12px}}
+.nav ul+.btn{margin-left:0}
+@media(max-width:1100px){.nav ul{display:none}}
+/* hero */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.top{display:grid;gap:22px 48px;align-items:end;margin-bottom:clamp(24px,3vw,36px)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}}
+.hero h1{font-size:clamp(40px,5.6vw,70px)}
+.top .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+/* console */
+.console{border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 2px 0 rgba(8,14,30,.04),0 18px 40px -28px rgba(8,14,30,.35);overflow:hidden;display:grid}
+@media(min-width:900px){.console{grid-template-columns:minmax(0,1.38fr) minmax(0,1fr)}}
+.camp{padding:20px clamp(16px,2vw,24px) 14px}
+.camphead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.camphead b{font-size:16px}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--green);font-weight:700;white-space:nowrap}
+.live i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0 12px}
+.figs div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.figs strong{display:block;font:800 clamp(22px,2.4vw,30px)/1.1 Syne,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.figs span{font-size:13px;color:var(--mute)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:#e8efff;color:var(--blue-ink)}
+.rows b{display:block;font-size:15px}
+.rows small{display:block;font-size:13.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st{font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.st.call{background:#e6eeff;color:var(--blue-ink)}
+.st.ok{background:#e3f6ec;color:var(--green)}
+.st.wait{background:#fff2df;color:var(--amber)}
+.st.no{background:#eef0f4;color:#525a6b}
+.st.stop{background:#fde8ec;color:var(--red)}
+.callcard{background:var(--blue);color:#fff;padding:20px clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:14px}
+.callcard .hd{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.callcard .hd b{font-size:16px}
+.callcard .t{font-variant-numeric:tabular-nums;white-space:nowrap;opacity:.9}
+.wave{height:64px;display:flex;align-items:center;gap:4px}
+.wave i{flex:1;max-width:8px;border-radius:8px;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){.wave i{animation:talk 1.1s ease-in-out infinite alternate}}
+@keyframes talk{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.tx{display:flex;flex-direction:column;gap:8px;font-size:14.5px;line-height:1.45}
+.tx p{padding:9px 12px;border-radius:12px;max-width:94%}
+.tx .ia{background:rgba(255,255,255,.14)}
+.tx .le{background:#fff;color:var(--ink);align-self:flex-end}
+.tx em{display:block;font-style:normal;font-size:12.5px;font-weight:700;opacity:.8;margin-bottom:2px}
+.res{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;border-top:1px solid rgba(255,255,255,.3);padding-top:12px}
+.res span{background:#fff;color:var(--green);font-weight:700;border-radius:999px;padding:5px 11px}
+.note{margin-top:10px}
+@media(max-width:899px){.callcard{order:-1}.rows li:nth-child(n+5){display:none}}
+@media(max-width:520px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.rows li{grid-template-columns:minmax(0,1fr) auto}.av{display:none}}
+/* blue band: how it works */
+.blue{background:var(--blue);color:#fff}
+.blue .lead{color:#e4ecff}
+.route{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;gap:28px;position:relative}
+@media(min-width:900px){.route{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.route::before{content:"";position:absolute;left:28px;right:12%;top:27px;height:3px;background:rgba(255,255,255,.55);border-radius:3px}}
+.route li{position:relative}
+.node{width:56px;height:56px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;position:relative;margin-bottom:16px}
+.route h3{margin-bottom:8px;font-size:21px}
+.route p{color:#e4ecff;font-size:16px}
+@media(max-width:899px){.route li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 16px}.node{grid-row:span 2;margin:0}.route::before{content:"";position:absolute;left:27px;top:28px;bottom:28px;width:3px;background:rgba(255,255,255,.55)}}
+/* sample call */
+.split{display:grid;gap:28px 56px;align-items:start}
+@media(min-width:900px){.split{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.script{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}
+.script li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:start}
+.script time{font-size:13.5px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:11px}
+.script p{padding:11px 14px;border-radius:14px;background:var(--soft)}
+.script .ia p{background:#e8efff}
+.script strong{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.crm{border:1px solid var(--line);border-radius:18px;padding:22px}
+@media(min-width:900px){.crm{position:sticky;top:92px}}
+.crm h3{margin-bottom:14px}
+.crm dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:15px}
+.crm dt{color:var(--mute)}
+.crm dd{margin:0;font-weight:500}
+.crm .sum{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.play{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:14px;color:var(--mute)}
+.play i{width:36px;height:36px;border-radius:50%;background:var(--blue);display:grid;place-items:center;flex:none}
+.bar{flex:1;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar span{display:block;width:38%;height:100%;background:var(--blue)}
+/* features */
+.feat{display:grid;gap:14px;margin-top:clamp(24px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.feat div{border:1px solid var(--line);border-radius:16px;padding:20px}
+.feat svg{color:var(--blue);margin-bottom:12px}
+.feat h3{margin-bottom:6px}
+.feat p{color:var(--mute);font-size:15.5px}
+/* rubros */
+.rub{display:grid;gap:0 48px;margin-top:clamp(20px,3vw,32px)}
+@media(min-width:760px){.rub{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rub div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 20px;padding:16px 0;border-top:1px solid var(--line)}
+.rub b{font-size:16.5px}
+.rub span{color:var(--mute);font-size:15.5px}
+@media(max-width:520px){.rub div{grid-template-columns:minmax(0,1fr)}}
+/* compliance */
+.law{background:var(--soft)}
+.lawtop{display:grid;gap:14px 56px;align-items:end}
+@media(min-width:900px){.lawtop{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}}
+.checks{list-style:none;margin:clamp(24px,3vw,36px) 0 0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.checks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.checks svg{color:var(--green);margin-top:1px}
+/* pilot */
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start}
+.steps i{width:40px;height:40px;border-radius:12px;background:#e8efff;color:var(--blue-ink);display:grid;place-items:center;font:700 17px/1 "DM Sans",system-ui,sans-serif;font-style:normal}
+.steps b{display:block}
+.steps span{color:var(--mute)}
+.price{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.price .btn{align-self:flex-start}
+/* faq */
+.faqwrap{display:grid;gap:12px 56px;align-items:start}
+@media(min-width:900px){.faqwrap{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.faqwrap>div:first-child{position:sticky;top:92px}}
+.faqwrap .lead{margin:14px 0 20px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 36px 18px 0;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font:400 26px/1 "DM Sans",sans-serif;color:var(--blue)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:var(--mute);max-width:70ch}
+/* closing */
+.close{background:var(--blue);color:#fff}
+.close .wrap{display:grid;gap:28px 48px;align-items:center}
+@media(min-width:760px){.close .wrap{grid-template-columns:auto minmax(0,1fr)}}
+.close img{width:clamp(150px,18vw,220px);border-radius:28px;box-shadow:0 0 0 1px rgba(255,255,255,.4)}
+.close h2{font-size:clamp(32px,4.4vw,54px)}
+.close p{color:#e4ecff;font-size:17px;margin:14px 0 22px;max-width:56ch}
+.close .cta{display:flex;flex-wrap:wrap;gap:12px}
+.close .btn{border-color:#fff}
+.close .btn.main{background:#fff;color:var(--blue-ink)}
+.close .btn:not(.main){background:transparent;color:#fff}
+footer{padding-block:32px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+footer nav a{color:var(--mute);text-decoration:none}
+footer nav a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M64BT9Z9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="nav"><div class="wrap band" style="padding-block:0">
+  <a class="brand" href="/" aria-label="Sando Call, inicio"><img src="/img/sando-mark.png" alt="" width="40" height="40"><span class="word">Sando <b>Call</b></span></a>
+  <ul>
+    <li><a href="/#productos">Servicios</a></li>
+    <li><a href="#como">Cómo funciona</a></li>
+    <li><a href="#llamada">La llamada</a></li>
+    <li><a href="#rubros">Rubros</a></li>
+    <li><a href="#cumplimiento">Cumplimiento</a></li>
+    <li><a href="#preguntas">Preguntas</a></li>
+  </ul>
+  <a class="btn main" href="https://wa.me/5491154577623?text=Hola%2C%20quiero%20una%20prueba%20piloto%20de%20las%20llamadas%20con%20IA%20de%20Sando%20Call" target="_blank" rel="noopener">Prueba piloto</a>
+</div></header>
+
+<main>
+<section class="band hero"><div class="wrap">
+  <div class="top">
+    <h1>Volvemos a llamar a tus leads fríos.</h1>
+    <div>
+      <p class="lead">Subís tu base y nuestra IA llama a cada contacto con voz natural, conversa, responde sus dudas y te deja en el CRM a los que quieren volver a hablar. Para cualquier rubro.</p>
+      <div class="cta">
+        <a class="btn main" href="https://wa.me/5491154577623?text=Hola%2C%20quiero%20una%20prueba%20piloto%20de%20las%20llamadas%20con%20IA%20de%20Sando%20Call" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.2l1.6 4-2 1.4a11 11 0 0 0 6.8 6.8l1.4-2 4 1.6V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Pedir prueba piloto</a>
+        <a class="btn" href="#como">Cómo funciona</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="console" role="img" aria-label="Panel de una campaña de ejemplo: 418 llamados, 121 atendieron, 23 interesados y 9 visitas agendadas, con una llamada en curso">
+    <div class="camp">
+      <div class="camphead"><b>Campaña: consultas de 0 km sin cerrar</b><span class="live"><i></i>Llamando por 32 líneas</span></div>
+      <div class="figs">
+        <div><strong>418</strong><span>Llamados</span></div>
+        <div><strong>121</strong><span>Atendieron</span></div>
+        <div><strong>23</strong><span>Interesados</span></div>
+        <div><strong>9</strong><span>Agendados</span></div>
+      </div>
+      <ul class="rows">
+        <li><span class="av">JP</span><div><b>Juan Pereyra</b><small>Consultó por un 0 km hace 3 meses</small></div><span class="st call">En llamada</span></li>
+        <li><span class="av">MG</span><div><b>Marta Giménez</b><small>Plan de ahorro, hace 5 meses</small></div><span class="st ok">Agendó visita</span></li>
+        <li><span class="av">DS</span><div><b>Diego Sosa</b><small>Usado con financiación, hace 2 meses</small></div><span class="st wait">Volver a llamar vie 11 h</span></li>
+        <li><span class="av">PM</span><div><b>Pablo Méndez</b><small>Pickup 4x4, hace 4 meses</small></div><span class="st no">Contestador, reintenta 17 h</span></li>
+        <li><span class="av">CR</span><div><b>Carla Ruiz</b><small>Utilitario, hace 6 meses</small></div><span class="st no">No le interesa</span></li>
+        <li><span class="av">LF</span><div><b>Lucía Fernández</b><small>SUV híbrida, hace 1 mes</small></div><span class="st stop">No llamar más</span></li>
+      </ul>
+    </div>
+    <div class="callcard">
+      <div class="hd"><div><b>Juan Pereyra</b><br>Automotora Delta</div><span class="t">01:12</span></div>
+      <div class="wave" id="wave" aria-hidden="true"></div>
+      <div class="tx">
+        <p class="ia"><em>Asistente IA</em>Hola Juan, te llamo de Automotora Delta. Soy un asistente virtual y la llamada se graba. Hace unos meses consultaste por un 0 km, ¿seguís buscando?</p>
+        <p class="le"><em>Juan</em>Sí, pero lo frené por la cuota.</p>
+        <p class="ia"><em>Asistente IA</em>Este mes hay planes con cuota más baja. ¿Querés que un vendedor te llame mañana con los números?</p>
+      </div>
+      <div class="res">Resultado en vivo <span>Interesado</span></div>
+    </div>
+  </div>
+  <p class="small note">Ejemplo de una campaña para una concesionaria. Nombres y números ficticios.</p>
+</div></section>
+
+<section class="band blue" id="como"><div class="wrap">
+  <h2>Subís la base. La IA hace las llamadas.</h2>
+  <p class="lead" style="margin-top:14px">Vos ya pagaste por esos contactos con anuncios. Llamarlos uno por uno lleva semanas; la IA los recorre por varias líneas a la vez.</p>
+  <ol class="route">
+    <li><span class="node"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><h3>Subís la base</h3><p>Excel o CSV con nombre, teléfono y qué consultó cada uno. Sacamos duplicados y números mal cargados.</p></li>
+    <li><span class="node"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><h3>La filtramos</h3><p>Cruzamos la base con el Registro No Llame y con tu lista de “no me llamen más”. Esos números no se llaman.</p></li>
+    <li><span class="node"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.2l1.6 4-2 1.4a11 11 0 0 0 6.8 6.8l1.4-2 4 1.6V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><h3>La IA llama</h3><p>En horario permitido y con voz natural. Se presenta, conversa, responde con los datos de tu negocio y reintenta si no atienden.</p></li>
+    <li><span class="node"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10 M10 20V4 M16 20v-7 M22 20H2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><h3>Recibís los resultados</h3><p>Cada contacto clasificado, con resumen y grabación. Los interesados te llegan al CRM y siguen por WhatsApp.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="llamada"><div class="wrap split">
+  <div>
+    <h2>Así suena una llamada de reactivación</h2>
+    <p class="lead" style="margin-top:14px">La IA sabe a quién llama y por qué. Habla con voseo, se deja interrumpir y nunca inventa un precio: usa solo lo que cargás vos.</p>
+    <ol class="script">
+      <li class="ia"><time>00:00</time><p><strong>Asistente IA</strong>Hola, ¿Marta? Te llamo de Automotora Delta. Soy un asistente virtual y la llamada se graba. ¿Tenés un minuto?</p></li>
+      <li><time>00:07</time><p><strong>Marta</strong>Sí, decime.</p></li>
+      <li class="ia"><time>00:09</time><p><strong>Asistente IA</strong>En mayo preguntaste por un plan de ahorro y no llegamos a cerrar nada. ¿Lo seguís pensando?</p></li>
+      <li><time>00:16</time><p><strong>Marta</strong>Sí, pero quería ver bien cuánto queda la cuota con lo que entrego.</p></li>
+      <li class="ia"><time>00:22</time><p><strong>Asistente IA</strong>Eso lo calcula un asesor con vos. ¿Te queda bien pasar por la concesionaria el jueves a las 11 o el sábado a las 10?</p></li>
+      <li><time>00:30</time><p><strong>Marta</strong>El sábado a las 10.</p></li>
+      <li class="ia"><time>00:32</time><p><strong>Asistente IA</strong>Listo, quedás agendada el sábado a las 10. Te mando la dirección por WhatsApp. ¡Gracias, Marta!</p></li>
+    </ol>
+  </div>
+  <aside class="crm" aria-label="Ficha de ejemplo que queda en el CRM">
+    <h3>Lo que te queda en el CRM</h3>
+    <dl>
+      <dt>Contacto</dt><dd>Marta Giménez</dd>
+      <dt>Resultado</dt><dd><span class="st ok">Agendó visita</span></dd>
+      <dt>Próximo paso</dt><dd>Visita el sábado a las 10 con un asesor</dd>
+      <dt>Interés</dt><dd>Alto</dd>
+      <dt>Duración</dt><dd>0:41</dd>
+    </dl>
+    <p class="sum">Quiere un plan de ahorro y saber la cuota tomando su usado. Se le mandó la dirección por WhatsApp.</p>
+    <div class="play" aria-hidden="true"><i><svg width="14" height="14" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></i><div class="bar"><span></span></div>Grabación</div>
+  </aside>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Lo que hace en cada llamada</h2>
+  <div class="feat">
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2 M7 8v8 M11 5v14 M15 8v8 M19 10v4 M21 12h0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><h3>Voz natural, rioplatense</h3><p>Habla con voseo, responde rápido y se deja interrumpir como una persona.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.2-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Sabe a quién llama</h3><p>Usa lo que consultó cada lead, cuándo y con quién habló.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.3 8-8 9-4.7-1-8-4.5-8-9V6z M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><h3>No inventa</h3><p>Responde solo con precios, promociones y datos que cargás vos.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18 M8 3v4 M16 3v4 M8 15l2.5 2.5L16 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Agenda</h3><p>Visitas, llamados o turnos, en los horarios que le pasás.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h12 M12 7l5 5-5 5 M20 5v14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pasa a una persona</h3><p>Si el lead lo pide, transfiere la llamada a tu equipo en el momento.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6 M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Reintenta</h3><p>Detecta el contestador y vuelve a llamar en otra franja, hasta 3 veces.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.3A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><h3>Sigue por WhatsApp</h3><p>Si el lead acepta, la charla continúa por escrito con tu bot o tu equipo.</p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 14l3-3 3 2 4-5 M8 21h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Panel en vivo</h3><p>Llamados, atendidos, interesados, grabaciones y costo por lead recuperado.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="rubros" style="padding-top:0"><div class="wrap">
+  <h2>Para cualquier rubro con una base sin llamar</h2>
+  <div class="rub">
+    <div><b>Concesionarias</b><span>Consultas por 0 km, usados y planes de ahorro que no cerraron.</span></div>
+    <div><b>Inmobiliarias</b><span>Interesados que visitaron y no ofertaron, y propietarios que no publicaron.</span></div>
+    <div><b>Clínicas y consultorios</b><span>Personas que pidieron presupuesto o turno y no volvieron.</span></div>
+    <div><b>Centros de estética</b><span>Consultas por tratamientos que nunca reservaron.</span></div>
+    <div><b>Seguros</b><span>Cotizaciones sin cerrar y pólizas que vencen.</span></div>
+    <div><b>Educación</b><span>Interesados en cursos y carreras que no se inscribieron.</span></div>
+    <div><b>Comercios y tiendas online</b><span>Clientes que dejaron de comprar.</span></div>
+    <div><b>Gimnasios y clubes</b><span>Socios que se dieron de baja o dejaron de ir.</span></div>
+  </div>
+</div></section>
+
+<section class="band law" id="cumplimiento"><div class="wrap">
+  <div class="lawtop">
+    <h2>Llamamos a quien corresponde, como corresponde.</h2>
+    <p class="lead">Una llamada mal hecha te cuesta el cliente y una denuncia. Por eso cada campaña cumple estas reglas, sin excepciones.</p>
+  </div>
+  <ul class="checks">
+    <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Filtro del Registro Nacional No Llame (Ley 26.951) antes de cada campaña.</span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Solo bases propias: gente que alguna vez te consultó o te compró. No trabajamos con bases compradas.</span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lunes a viernes de 9 a 20 y sábados de 9 a 13. Nunca domingos ni feriados.</span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>La IA dice de qué negocio llama, que es un asistente virtual y que la llamada se graba.</span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Si alguien pide que no lo llamen más, queda dado de baja en el momento.</span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Registro de cada llamada: número, fecha, hora, duración y resultado.</span></li>
+  </ul>
+</div></section>
+
+<section class="band" id="piloto"><div class="wrap split">
+  <div>
+    <h2>Empezá con una prueba piloto</h2>
+    <ol class="steps">
+      <li><i>1</i><div><b>Nos pasás una parte de tu base</b><span>Y la info de tu negocio: qué vendés, precios, promociones, horarios y a quién pasar los interesados.</span></div></li>
+      <li><i>2</i><div><b>Armamos el guion con vos</b><span>Lo escuchás y lo probás antes de que salga una sola llamada.</span></div></li>
+      <li><i>3</i><div><b>La IA llama y ves cada resultado</b><span>Con los números en la mano, decidís si seguimos con el resto de la base.</span></div></li>
+    </ol>
+  </div>
+  <div class="price">
+    <h3>¿Cuánto cuesta?</h3>
+    <p class="lead">Depende del tamaño de tu base y de cuántas llamadas por día necesitás. Te pasamos el precio cerrado, por escrito, antes de arrancar.</p>
+    <a class="btn main" href="https://wa.me/5491154577623?text=Hola%2C%20quiero%20una%20prueba%20piloto%20de%20las%20llamadas%20con%20IA%20de%20Sando%20Call" target="_blank" rel="noopener">Pedir prueba piloto</a>
+  </div>
+</div></section>
+
+<section class="band" id="preguntas" style="padding-top:0"><div class="wrap faqwrap">
+  <div>
+    <h2>Preguntas frecuentes</h2>
+    <p class="lead">¿Te queda alguna otra? Escribinos y te contestamos el mismo día.</p>
+    <a class="btn" href="https://wa.me/5491154577623?text=Hola%2C%20quiero%20consultar%20por%20las%20llamadas%20con%20IA%20de%20Sando%20Call" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+  </div>
+  <div class="faq">
+    <details><summary>¿Se nota que es una IA?</summary><p>Sí, y lo dice: al empezar se presenta como asistente virtual. La voz es natural, habla en rioplatense y se deja interrumpir como una persona.</p></details>
+    <details><summary>¿Y si el lead quiere hablar con una persona?</summary><p>La IA le pasa la llamada a alguien de tu equipo en el momento o le agenda un llamado para cuando le quede cómodo.</p></details>
+    <details><summary>¿Puedo llamar a toda mi base?</summary><p>A tu base propia, sí, pero no a todos: antes de cada campaña sacamos los números inscriptos en el Registro No Llame y los que pidieron no ser llamados. Llamamos solo en horario permitido y registramos cada llamada.</p></details>
+    <details><summary>¿Desde qué número llaman?</summary><p>Desde líneas móviles argentinas, así el contacto ve un número local.</p></details>
+    <details><summary>¿Qué necesito para arrancar?</summary><p>Tu base en Excel o CSV con nombre, teléfono y lo que consultó cada uno, más la información de tu negocio: productos, precios, promociones, horarios y a quién pasar los interesados.</p></details>
+    <details><summary>¿Cuántas llamadas hace?</summary><p>Llama por varias líneas a la vez, así que una base de miles de contactos se recorre en días, no en meses. Arrancamos con un ritmo moderado y lo subimos según los resultados.</p></details>
+    <details><summary>¿Qué pasa con los datos y las grabaciones?</summary><p>Son tuyos. Solo los ven tu equipo y nosotros, y las grabaciones se borran solas a los 90 días salvo que pidas otra cosa.</p></details>
+  </div>
+</div></section>
+
+<section class="band close" id="contacto"><div class="wrap">
+  <img src="/img/sando-logo.jpg" alt="Logo de Sando Call: Conectamos personas, impulsamos negocios" width="220" height="220">
+  <div>
+    <h2>Tu base ya está. Falta llamarla.</h2>
+    <p>Contanos tu rubro y cuántos contactos tenés sin llamar. Te mostramos cómo sonaría la llamada para tu negocio.</p>
+    <div class="cta">
+      <a class="btn main" href="https://wa.me/5491154577623?text=Hola%2C%20quiero%20una%20prueba%20piloto%20de%20las%20llamadas%20con%20IA%20de%20Sando%20Call" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      <a class="btn" href="/">Ver todos los servicios</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <a class="brand" href="/" aria-label="Sando Call, inicio"><img src="/img/sando-mark.png" alt="" width="40" height="40" loading="lazy"><span class="word">Sando <b>Call</b></span></a>
+  <nav aria-label="Pie de página"><a href="/">Inicio</a><a href="/#productos">Servicios</a><a href="/atiendex">Atiendex</a><a href="#preguntas">Preguntas</a><a href="https://wa.me/5491154577623?text=Hola%2C%20quiero%20consultar%20por%20las%20llamadas%20con%20IA%20de%20Sando%20Call" target="_blank" rel="noopener">WhatsApp</a><a href="/privacidad">Privacidad</a><a href="/terminos">Términos</a></nav>
+  <p class="small" style="flex-basis:100%">© 2026 Sando Call · Buenos Aires, Argentina · Atendemos todo el país. Conectamos personas, impulsamos negocios.</p>
+</div></footer>
+
+<script>
+{
+  const stops = [[0,186,255],[255,45,155],[255,122,0]];
+  const mix = (t) => {
+    const s = t * (stops.length - 1), i = Math.min(Math.floor(s), stops.length - 2), f = s - i;
+    return 'rgb(' + stops[i].map((c, k) => Math.round(c + (stops[i + 1][k] - c) * f)).join(',') + ')';
+  };
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const hs = Array.from({length: 44}, (_, i) => Math.round(28 + 72 * Math.sin(Math.PI * (i + .5) / 44) * (.55 + .45 * rnd())));
+  const w = document.getElementById('wave');
+  if (w) w.innerHTML = hs.map((h, i) => '<i style="height:' + h + '%;background:' + mix(i / (hs.length - 1)) + ';animation-delay:-' + ((i * 37) % 100) / 100 + 's"></i>').join('');
+}
+</script>
+<script>
+{
+  const CONV = 'AW-18616847358/3ct8CO-okcYdEP6Xmq1F';
+  const ubic = a => a.closest('.nav') ? 'nav' : a.closest('.hero') ? 'hero' : a.closest('#piloto') ? 'piloto' : a.closest('#preguntas') ? 'preguntas' : a.closest('.close') ? 'cierre' : a.closest('footer') ? 'pie' : 'otro';
+  document.querySelectorAll('a[href*="wa.me/"]').forEach(a => a.addEventListener('click', () => {
+    try { (window.dataLayer = window.dataLayer || []).push({ event: 'whatsapp_click', ubicacion: 'llamadas-ia/' + ubic(a), servicio: 'Llamadas con IA' }); } catch (e) {}
+    try { if (window.gtag) gtag('event', 'conversion', { send_to: CONV, value: 1.0, currency: 'ARS' }); } catch (e) {}
+  }));
+}
+</script>
+</body>
+</html>
